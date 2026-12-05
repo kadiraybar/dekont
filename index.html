@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hesap Özeti — Hatice İncekara Aybar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="sheet">
+    <header class="head">
+      <img class="logo" src="logo.png" alt="M logosu" width="120" height="120">
+
+      <div class="firm-main">
+        <h1 class="firm-name">Hatice İNCEKARA AYBAR</h1>
+        <p class="firm-role">MALİ MÜŞAVİR</p>
+        <p class="firm-role">SERBEST MUHASEBECİ</p>
+        <p class="firm-addr firm-addr-first">Marulcu Mahallesi Kurtuluş Caddesi No:45 Merkez / Afyonkarahisar</p>
+      </div>
+
+      <div class="head-side">
+        <p class="doc-title">HESAP ÖZETİ</p>
+        <input class="doc-date" id="docDate" type="text" inputmode="numeric" aria-label="Tarih" spellcheck="false">
+      </div>
+    </header>
+
+    <section class="customer">
+      <span class="sayin">Sayın</span>
+      <span class="customer-name" id="customerName" contenteditable="true" spellcheck="false"
+            data-placeholder="Müşteri Adı Soyadı">Ahmet Yasir Kırat</span>
+    </section>
+
+    <section class="items" id="items">
+      <div class="item">
+        <span class="item-label" contenteditable="true" spellcheck="false">Muhasebe Bedeli</span>
+        <input class="item-price" type="text" inputmode="decimal" value="3.000,00" aria-label="Tutar" spellcheck="false">
+        <button class="item-remove" type="button" title="Satırı kaldır" aria-label="Satırı kaldır">&times;</button>
+      </div>
+    </section>
+
+    <button class="add-row" id="addRow" type="button">+ Satır Ekle</button>
+
+    <div class="total">
+      <p class="total-label">TOPLAM MİKTAR</p>
+      <p class="total-amount" id="total">₺0,00</p>
+    </div>
+  </main>
+
+  <div class="toolbar">
+    <button class="btn btn-secondary" id="pngBtn" type="button">PNG indir</button>
+    <button class="btn btn-primary" id="pdfBtn" type="button">PDF indir</button>
+    <button class="btn btn-whatsapp" id="waBtn" type="button">WhatsApp ile paylaş</button>
+  </div>
+  <p class="hint" id="waHint" role="status" hidden></p>
+
+  <script src="vendor/html2canvas.min.js"></script>
+  <script src="vendor/jspdf.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
